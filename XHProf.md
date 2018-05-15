@@ -2,7 +2,7 @@
 
 * [xhprof в репозитарии PECL](http://pecl.php.net/package/xhprof)
 
-* [Руководство по PHP/Справочник функций/Изменение поведения PHP/Hierarchical Profiler](http://php.net/manual)/ru/book.xhprof.php
+* [Руководство по PHP/Справочник функций/Изменение поведения PHP/Hierarchical Profiler](http://php.net/manual/ru/book.xhprof.php)
 
 * [Дмитрий Науменко "Профилирование в PHP c XDebug, XHprof, Blackfire" ](https://www.youtube.com/watch?v=vk3o5ztPz5M)
 
