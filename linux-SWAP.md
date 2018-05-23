@@ -1,5 +1,51 @@
+[Обновление ядра Linux до новой версии](https://losst.ru/obnovlenie-yadra-linux-do-4-4)
+
+Определяем свою версию Linux
+>  uname -r
+>
+> 4.6.7-040607-generic
+
+Идем на [сайт с ядрами](http://kernel.ubuntu.com/~kernel-ppa/mainline/).
+Качаем нужные файлы и ложим отдельно в любую директорию, например у меня:
+> v4.6.7 mainline build
+>
+> Build for amd64 succeeded (see BUILD.LOG.amd64):
+>
+>   linux-headers-4.6.7-040607_4.6.7-040607.201608160432_all.deb
+>
+>   linux-headers-4.6.7-040607-generic_4.6.7-040607.201608160432_amd64.deb
+>
+>   linux-image-4.6.7-040607-generic_4.6.7-040607.201608160432_amd64.deb
+
+Заходим терминалом во временную папку со скачанными файлами:
+>  dpkg -i *.deb
+>
+> sudo update-grub
+
+Перегружаемся и пользуемся. Если Linux перестал работать или работает нестабильно, то выбираем в меню перед загрузкой ОС старое ядро.
+
+Удалить можно через Synaptic либо dpkg
+
+>  dpkg-query -l | grep "4.6.7"
+
+>ii  linux-headers-4.6.7-040607                                  4.6.7-040607.201608160432                                all          Header files related to Linux kernel version 4.6.7
+
+> ii  linux-headers-4.6.7-040607-generic                          4.6.7-040607.201608160432                                amd64        Linux kernel headers for version 4.6.7 on 64 bit x86 SMP
+
+> ii  linux-image-4.6.7-040607-generic                            4.6.7-040607.201608160432                                amd64        Linux kernel image for version 4.6.7 on 64 bit x86 SMP
+
+Удаляем 
+
+> dpkg -r linux-headers-4.6.7-040607
+>
+> dpkg -r linux-headers-4.6.7-040607-generic
+>
+> dpkg -r linux-image-4.6.7-040607-generic
+>
+> sudo update-grub
 
 ***
+
 Иван Загляда, [17.05.18 15:20]
 Чисто ради интереса. Может знаешь решения, которые позволяют динамически делить канал интернета между пользователями в зависимости от активности за последниюю минуту?
 Например, канал 100мбит. По статистике за последнюю минуту было активно 2 пользователя.
