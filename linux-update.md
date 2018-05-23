@@ -37,6 +37,8 @@
 
 Удалить можно через Synaptic либо dpkg
 
+Сначала смотрим как называются паркеты.
+
 `dpkg-query -l | grep "4.6.7"`
 
 >ii  linux-headers-4.6.7-040607                                  4.6.7-040607.201608160432                                all          Header files related to Linux kernel version 4.6.7
@@ -45,7 +47,7 @@
 >
 > ii  linux-image-4.6.7-040607-generic                            4.6.7-040607.201608160432                                amd64        Linux kernel image for version 4.6.7 on 64 bit x86 SMP
 
-Удаляем (не проверял)
+Затем удаляем (не проверял). Встречается упоминание, что порядок удаляемых пакетов имеет значение.
 
 `dpkg -r linux-headers-4.6.7-040607 linux-headers-4.6.7-040607-generic linux-image-4.6.7-040607-generic`
 
