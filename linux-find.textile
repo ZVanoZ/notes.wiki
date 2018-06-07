@@ -1,0 +1,32 @@
+**find**
+
+позволяет искать файлы в указанной директории и поддиректориях. 
+
+Критериев поиска множество: 
+
+* **man find**
+** по обычному шаблону имени "-name"
+** по шаблону имени PCRE "-regex" 
+** по правам файла "-perm"
+** по правам на запись "-writable" "-readable"
+** по размеру файла "-size"
+** по типу файла (директория, сокет, символическая ссылка и т.д.) "-type"
+** по имени пользователя (владелец, последний записавший) "-uid" "-user"
+
+
+***
+
+**Примеры**
+
+Найти файлы с текстом "skype" в домашней директории пользователя
+
+bq. $ find ~ -name *skype*
+/home/ivan/.config/skypeforlinux
+/home/ivan/.config/skypeforlinux/logs/skype-startup.log
+/home/ivan/.config/skypeforlinux/SkypeRT/skypert.conf
+/home/ivan/.config/skypeforlinux/media-stack/skypeforlinux.msrtc-0-2369363638.blog
+/home/ivan/.config/skypeforlinux/media-stack/skypeforlinux.msrtc-1-2835463340.blog
+/home/ivan/.config/skypeforlinux (deleted)
+/home/ivan/.config/autostart/skypeforlinux.desktop
+/home/ivan/.cache/upstart/update-notifier-crash-_var_crash__usr_share_skypeforlinux_skypeforlinux.1000.crash.log
+
