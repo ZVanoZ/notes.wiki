@@ -1,6 +1,6 @@
 Установить утилите zdpack атрибут "запускаемый"
 
-`$ cd /usr/bin/`
+`$ cd /usr/local/bin/`
 
 `$ sudo chmod 775 zdpack`
 
