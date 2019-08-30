@@ -16,16 +16,22 @@
 
 Рекурсивно сменить владельца и группу для директории "site.local"
 
-`cd /var/www/`
+`$ cd /var/www/`
 
-`sudo chown -R ivan:ivan site.local`
+`$ sudo chown -R ivan:ivan site.local`
 
 ***
 
 Рекурсивно выдать полные права на директорию "site.local" (1+2+4=7 << 1 - запуск, 2 - изменение, 4 - чтение). По разрядам: 1я цифра - владелец, 2я - группа владельцев, 3я - другие.
 
-`cd /var/www/`
+`$ cd /var/www/`
 
-`sudo chmod -R 777 site.local`
+`$ sudo chmod -R 777 site.local`
+
+***
+
+Переместить все файлы кроме "trunk" в директорию "trunk"
+
+`$ mv !(trunk) trunk/`
 
 ***
