@@ -30,6 +30,12 @@
 
 ***
 
+Создать три каталога ["branches", "tags", "trunk"]
+
+`$ mkdir branches tags trunk`
+
+***
+
 Переместить все файлы кроме "trunk" в директорию "trunk"
 
 `$ mv !(trunk) trunk/`
