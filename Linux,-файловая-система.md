@@ -41,3 +41,12 @@
 `$ mv !(trunk) trunk/`
 
 ***
+
+Создать "мягкую ссылку".  Ссылка является аналогом ярлыка в Windows.
+
+Создаем ссылку с именем "Android" в домашней директории, а источник это папка ".../link.home/Android/"
+
+
+`$ ln -s /media/ivan/myDisk/links/link.home/Android/ ~/Android`
+
+***
