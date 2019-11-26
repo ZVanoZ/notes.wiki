@@ -3,7 +3,10 @@
 
 Рекурсивно удаляет все файлы и каталоги внутри папки "backend/data/sessions/"
 
-`rm -vrif backend/data/sessions/*`
+-v (--verbose) отладочная информация в консоль; -r (-R, --recursive) рекурсивно; -i prompt before every removal; -f (--force) ignore nonexistent files and arguments, never prompt
+
+
+`$ rm -vrif backend/data/sessions/*`
 
 ***
 
