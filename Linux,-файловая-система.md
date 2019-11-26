@@ -3,7 +3,7 @@
 
 Рекурсивно удаляет все файлы и каталоги внутри папки "backend/data/sessions/"
 
-`sudo rm -vrif backend/data/sessions/*`
+`rm -vrif backend/data/sessions/*`
 
 ***
 
