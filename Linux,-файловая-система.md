@@ -1,6 +1,12 @@
 
 ***
 
+Рекурсивно удаляет все файлы и каталоги внутри папки "backend/data/sessions/"
+
+`sudo rm -vrif backend/data/sessions/*`
+
+***
+
 Установить утилите zdpack атрибут "запускаемый"
 
 `$ cd /usr/local/bin/`
